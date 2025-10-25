@@ -1,0 +1,67 @@
+===============================================
+  MOUSE TRAIL - TRAY APP - QUICK START
+===============================================
+
+STEP 1: Install Dependencies (ONE TIME ONLY)
+---------------------------------------------
+Double-click: install_dependencies.bat
+
+Wait for it to finish and press any key to close.
+
+
+STEP 2: Start the App
+---------------------------------------------
+Double-click: start_mouse_trail.pyw
+    OR
+Double-click: start_tray.bat
+
+The app will start silently - no window will appear!
+
+
+STEP 3: Find the Tray Icon
+---------------------------------------------
+Look in your system tray (bottom-right corner, near the clock).
+You may need to click the up arrow (^) to see hidden icons.
+
+The icon looks like pink circles (the trail effect).
+
+
+STEP 4: Use the App
+---------------------------------------------
+Right-click the tray icon to see menu:
+  - Toggle Trail: Turn trail on/off
+  - Exit: Close the application
+
+
+TROUBLESHOOTING
+---------------------------------------------
+If the app closes immediately:
+  1. Run install_dependencies.bat first
+  2. An error message should appear telling you what's wrong
+
+If you don't see the tray icon:
+  1. Check the hidden icons area (click ^ in system tray)
+  2. The app might have crashed - try running from command line:
+     python mouse_trail_tray.pyw
+     (This will show any error messages)
+
+To verify it's running:
+  - Open Task Manager (Ctrl+Shift+Esc)
+  - Look for "pythonw.exe" in the Processes tab
+
+
+CUSTOMIZATION
+---------------------------------------------
+Edit mouse_trail_tray.pyw and change these values (around line 25):
+
+  self.trail_length = 13       # Number of segments
+  self.trail_color = '#FF33AA' # Color (hex code)
+  self.line_width = 7          # Thickness
+
+
+AUTO-START ON WINDOWS BOOT
+---------------------------------------------
+1. Right-click start_mouse_trail.pyw
+2. Select "Create shortcut"
+3. Press Win+R, type: shell:startup
+4. Move the shortcut to the folder that opens
